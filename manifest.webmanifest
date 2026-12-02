@@ -1,0 +1,15 @@
+{
+  "name": "Blackjack Book",
+  "short_name": "Blackjack Book",
+  "description": "Play blackjack and learn the book (basic strategy) hand by hand.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A3427",
+  "theme_color": "#0C3B2C",
+  "icons": [
+    { "src": "icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
